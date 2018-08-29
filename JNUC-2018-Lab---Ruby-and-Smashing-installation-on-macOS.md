@@ -10,7 +10,7 @@ Install Ruby via Homebrew
 
     brew install ruby
 
-Install Smashing
+Install Smashing components Smashing and Bundler
 
     gem install bundler
     gem install smashing
